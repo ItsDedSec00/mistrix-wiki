@@ -58,7 +58,7 @@ You choose these when you sign up and can change them here at any time. A change
 - **Share session data to improve Mistrix**: what you write, what your Domina writes back and what the app makes of it is kept so the chat can be improved.
 - **Allow anonymised session data for model training**: lets anonymised conversations be used for training. It needs the first switch and turns off with it.
 - **Show my username on leaderboards**: your username appears on the leaderboards in Mistrix and on the Mistrix Discord server. When off, you appear as Anonymous.
-- **Logs you sent**: this row only appears once you have sent a log with a report or a rating of a message. Each log is deleted after 90 days, and tapping the row deletes them all now. Your reports and ratings stay.
+- **Logs you sent**: this row only appears once you have sent a log with a report or a rating of a message. Each log is deleted after 30 days, and tapping the row deletes them all now. Your reports and ratings stay.
 
 What happens to your data in general is on the [Privacy](../safety/privacy.md) page.
 

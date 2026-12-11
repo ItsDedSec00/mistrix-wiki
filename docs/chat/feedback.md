@@ -37,7 +37,7 @@ You see **Reported. Thank you.** when it is sent.
 Both sheets have a box **Also send my log for this message**.
 
 - It is **never ticked for you**. You tick it, per message, if you want to.
-- If you tick it, we receive the conversation up to that message, what the chat tells your Domina about you (profile, limits, items, goal, routines) and the app's technical log. It is stored encrypted for up to 90 days so we can look into what you reported or rated.
+- If you tick it, we receive the conversation up to that message, what the chat tells your Domina about you (profile, limits, items, goal, routines) and the app's technical log. It is stored encrypted for up to 30 days so we can look into what you reported or rated.
 - Your safe word is never included.
 - To delete logs you sent, go to **You** > **Data Privacy** > **Logs you sent**. The row appears once you have sent one.
 - If the log could not be sent, the rating or report still went through.

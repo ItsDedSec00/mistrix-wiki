@@ -10,7 +10,7 @@ Features are the optional parts of Mistrix. Expose and Findom are off until you 
 !!! info "Where in the app"
     **Features** in the sidebar, or in the bottom bar if you added it under **You** > **App** > **Bottom bar**.
 
-The **Features** screen lists **Chastity** (**On** once Chaster is connected), **Expose** and **Findom** with their current state (**On** or **Off**). The clock icon opens **Feature history**. Routines, AI Studio and notifications have their own places in the app and are described here too.
+The **Features** screen lists **Chastity** (**On** once Chaster is connected), **Expose** and **Findom** with their current state (**On** or **Off**). The clock icon opens **Feature history**. **Toys** has its row there too. Routines, Live, AI Studio and notifications have their own places in the app and are described here too.
 
 ## Pages
 
@@ -19,6 +19,8 @@ The **Features** screen lists **Chastity** (**On** once Chaster is connected), *
 - [Chastity](chastity.md): link your Chaster lock and decide what your Domina may change.
 - [Expose](expose.md): a private board where your Domina puts your secrets on display. Only you see it.
 - [Findom](findom.md): tribute cards, Charms, and the Stop Findom button.
+- [Toys](toys.md): connect a vibrating toy that your Domina switches on and off in the chat.
+- [Live](live.md): watch Daisy on cam and tip her with Charms.
 - [AI Studio](ai-studio.md): make images and short clips from your own images and Domina portraits.
 - [Notifications](notifications.md): push messages, how often, quiet hours, and a delivery check.
 

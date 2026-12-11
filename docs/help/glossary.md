@@ -26,7 +26,7 @@ The ring next to your level. It changes as you reach certain levels, from white 
 A small box from Mistrix inside the conversation. It asks for your yes or no, or tells you what happened. [Cards](../chat/cards.md)
 
 ### Charms
-The in-app currency. You spend them on pictures, AI Studio, tribute and extra messages. They have no value outside the app. [Charms](../plans/charms.md)
+The in-app currency. You spend them on pictures, AI Studio, tribute, Live and extra messages. They have no value outside the app. [Charms](../plans/charms.md)
 
 ### Chaster
 The separate chastity app you can connect to Mistrix. Your Domina can then read your lock and change it within the limits you set. [Chastity](../features/chastity.md)
@@ -92,6 +92,9 @@ The button that gives your Chaster lock back to you. The lock keeps running, but
 ### Hard limit
 Something you never want to happen, marked with the cross on the Fetish Map. It ranks above your goal and your rules. [Hard limits](../safety/hard-limits.md)
 
+### Heat
+The bar at the top right of a Live cam. It rises with every tip and cools down over time. [Live](../features/live.md)
+
 ## I
 
 ### In a scene / Just talking
@@ -121,8 +124,11 @@ Whoever holds the key to your Chaster lock. When Mistrix is the keyholder, your 
 ### Level
 Your place on the experience ladder, 0 to 100. It does not change how demanding your Domina is. [XP & Badges](../plans/xp-and-badges.md)
 
+### Live
+A cam show with Daisy, an AI-generated character in pre-produced clips. You tip her with Charms to choose what she does next. [Live](../features/live.md)
+
 ### Logs you sent
-Logs you chose to send with a rating or a report. Each is deleted after 90 days, and you can delete them all under **You** > **Data Privacy**. [Feedback](../chat/feedback.md)
+Logs you chose to send with a rating or a report. Each is deleted after 30 days, and you can delete them all under **You** > **Data Privacy**. [Feedback](../chat/feedback.md)
 
 ## M
 
@@ -198,6 +204,12 @@ A single thing to do, once, with an optional deadline. [Tasks](../features/tasks
 
 ### Timer
 The countdown chip at the top right of the chat for something meant to last a set time. [Timers](../chat/timers.md)
+
+### Tip Menu
+The list of actions and outfits on a Live cam, each with its price in Charms. [Live](../features/live.md)
+
+### Toys
+A vibrating toy you connect under **Features** > **Toys**, so your Domina can switch it on and off in the chat. [Toys](../features/toys.md)
 
 ### Trans Domina
 A trans character. The app's labels read "she" and "her" for a Trans Domina. [Presets](../dominas/presets.md)

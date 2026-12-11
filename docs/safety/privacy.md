@@ -46,6 +46,19 @@ Not encrypted in this way:
 - Pictures are files with their own address. Anyone who has the address of a picture can open it, so do not share it.
 - We do not sell your personal data and do not use it for third-party advertising.
 
+## Toys
+
+- With **Bluetooth** or **Intiface Central**, commands go from the page to your toy on your own device. No toy command passes through our servers.
+- What kind of toy it is, if you set it, is sent with your messages so your Domina knows. **Not set** keeps it out.
+- **Lovense Remote** runs through the servers of Lovense (HYTTO PTE. LTD., Singapore), which decides itself how it uses the data. Lovense receives a random ID we create for you (never your name, email or username), every command for your toy, your toys as Lovense Remote reports them and your connection data such as your IP address. This reveals something about your sex life and leaves the EU, so this way only unlocks after your explicit consent. You can withdraw it on the Toys screen at any time. See [Toys](../features/toys.md).
+
+## Live
+
+- You open Live from the app. It signs you in with your Mistrix account and keeps you signed in with a cookie for at most 12 hours.
+- Your tips, actions and outfit choices are recorded with your account so they can play and so the page can show which are yours. Other viewers see the amount and the action, never your username.
+- The number of people watching is counted without naming anyone.
+- Charms you spend on Live appear in your Charms history like any other spending. See [Live](../features/live.md).
+
 ## Your choices
 
 Three optional choices, asked when you register and changeable any time under **You** > **Data Privacy**:

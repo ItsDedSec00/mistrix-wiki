@@ -19,6 +19,7 @@ The safe word stops whatever is happening in the chat. Nothing is asked and noth
 - A card appears: "Everything stops here. Take your time. There is no judgment."
 - She answers with care, not with the scene.
 - An open Findom demand is withdrawn. Findom itself stays on unless you switch it off. See [Stop Findom](stop-findom.md).
+- Every connected toy stops at once. See [Toys](../features/toys.md).
 - Her mood towards you is reset to neutral.
 
 ## Type your own word

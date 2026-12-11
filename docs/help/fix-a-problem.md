@@ -25,6 +25,24 @@ Find your problem, try the fix, follow the link if you need more.
 
     More: [Notifications](../features/notifications.md).
 
+??? question "My toy does not react"
+    !!! info "Where in the app"
+        **Features** > **Toys**
+
+    - The way you use must say **Connected**, and your toy must be listed under **Toys**. Tap **Test** to check it.
+    - Lovense Remote: keep the app open on your phone. If your toy is not listed, connect it in Lovense Remote first.
+    - Bluetooth: close the toy maker's own app, then tap **Pair** again. After a reload you need to pair again.
+    - Intiface Central: start the app and connect your toy there before you tap **Connect**.
+    - Leaving the app or locking your screen stops the toy. Keep Mistrix open while you play.
+    - A way that is greyed out cannot run in this browser. The row says what to use instead.
+
+    More: [Toys](../features/toys.md).
+
+??? question "Live asks me to sign in"
+    - Open Live again from the **Dashboard** with **Live (Beta)**. Your sign-in for Live ends after at most 12 hours.
+
+    More: [Live](../features/live.md).
+
 ??? question "The camera stays black in the age check"
     !!! info "Where in the app"
         **Age Verification** screen > **Try Again**
